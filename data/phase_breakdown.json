@@ -1,0 +1,106 @@
+{
+  "batters": {
+    "2490": {
+      "Powerplay": 85.7,
+      "Middle": 129.8,
+      "Death": 153.0
+    },
+    "48504": {
+      "Powerplay": 189.7,
+      "Middle": 186.9,
+      "Death": 90.0
+    },
+    "50284": {
+      "Powerplay": 222.3,
+      "Middle": 212.8,
+      "Death": 290.0
+    },
+    "3024": {
+      "Powerplay": 120.5,
+      "Middle": 126.3,
+      "Death": 166.1
+    },
+    "7059": {
+      "Powerplay": 108.2,
+      "Middle": 137.8,
+      "Death": 170.3
+    },
+    "23450": {
+      "Powerplay": 139.9,
+      "Middle": 148.6,
+      "Death": 211.0
+    },
+    "768": {
+      "Powerplay": 140.0,
+      "Middle": 150.6,
+      "Death": 181.6
+    },
+    "22565": {
+      "Powerplay": 150.3,
+      "Middle": 138.8,
+      "Death": 130.8
+    },
+    "8726": {
+      "Powerplay": 125.3,
+      "Middle": 122.1,
+      "Death": 160.0
+    },
+    "1101": {
+      "Powerplay": 90.9,
+      "Middle": 127.8,
+      "Death": 149.5
+    }
+  },
+  "bowlers": {
+    "7052": {
+      "Powerplay": 6.45,
+      "Middle": 9.67,
+      "Death": 13.11
+    },
+    "1159": {
+      "Powerplay": 6.67,
+      "Middle": 6.0,
+      "Death": 8.51
+    },
+    "6284": {
+      "Powerplay": 9.63,
+      "Middle": 8.53,
+      "Death": 9.33
+    },
+    "6272": {
+      "Powerplay": 10.24,
+      "Middle": 7.81,
+      "Death": 7.17
+    },
+    "1101": {
+      "Powerplay": null,
+      "Middle": 5.68,
+      "Death": 8.83
+    },
+    "4229": {
+      "Powerplay": 7.38,
+      "Middle": 8.25,
+      "Death": 6.32
+    },
+    "4692": {
+      "Powerplay": 8.67,
+      "Middle": 7.96,
+      "Death": 10.31
+    },
+    "2436": {
+      "Powerplay": 8.83,
+      "Middle": 8.52,
+      "Death": 9.98
+    },
+    "1758": {
+      "Powerplay": 9.64,
+      "Middle": 7.48,
+      "Death": 11.18
+    },
+    "34485": {
+      "Powerplay": null,
+      "Middle": 6.33,
+      "Death": 7.11
+    }
+  }
+}
